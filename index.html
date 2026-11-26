@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planora | Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <h2>Planora</h2>
+    <p>Organize your work. Achieve more.</p>
+  </div>
+  <div class="student">
+    Palak Sharma | 23BCON1668 | JECRC University
+  </div>
+</header>
+
+<main>
+  <section class="welcome">
+    <h1>My Task Dashboard</h1>
+    <p>Manage your daily tasks in one place.</p>
+  </section>
+
+  <section class="task-form">
+    <h2>Add a New Task</h2>
+    <form id="taskForm">
+      <input id="title" type="text" placeholder="Task title" required>
+      <input id="description" type="text" placeholder="Task description">
+      <button type="submit">+ Add Task</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <section class="tasks">
+    <h2>My Tasks</h2>
+    <div id="taskList">Loading tasks...</div>
+  </section>
+</main>
+
+<footer>
+  Developed by Palak Sharma | Roll No. 23BCON1668<br>
+  B.Tech CSE | Section P | JECRC University
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

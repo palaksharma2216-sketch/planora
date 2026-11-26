@@ -1,0 +1,150 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4fb;
+  color: #24243a;
+}
+
+header {
+  background: #35256b;
+  color: white;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header p {
+  margin-top: 5px;
+  color: #ddd5ff;
+}
+
+.student {
+  font-size: 13px;
+}
+
+main {
+  max-width: 1000px;
+  width: 90%;
+  margin: 35px auto;
+}
+
+.welcome {
+  background: linear-gradient(120deg, #5940a3, #8972d4);
+  color: white;
+  padding: 35px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+
+.welcome h1 {
+  margin-bottom: 10px;
+}
+
+.task-form, .tasks {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #0000000d;
+}
+
+.task-form h2, .tasks h2 {
+  margin-bottom: 18px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+input {
+  flex: 1;
+  min-width: 180px;
+  padding: 13px;
+  border: 1px solid #d5d1e5;
+  border-radius: 7px;
+}
+
+button {
+  background: #6246b5;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #48318e;
+}
+
+.task-card {
+  border: 1px solid #e6e2f0;
+  border-left: 5px solid #795bd0;
+  border-radius: 8px;
+  padding: 17px;
+  margin: 12px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.task-card p {
+  margin-top: 7px;
+  color: #777;
+}
+
+.completed h3 {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.delete {
+  background: #dc4545;
+}
+
+.delete:hover {
+  background: #b72e2e;
+}
+
+#message {
+  margin-top: 12px;
+  color: #397c45;
+}
+
+footer {
+  background: #35256b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 1.8;
+}
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .welcome {
+    padding: 25px;
+  }
+}
